@@ -16,7 +16,6 @@ Instead of hard binary class predictions, the system outputs a continuous anomal
 
 ## 3. Demo
 
-_(Upload your demo GIF here)_  
 ![Demo GIF](assets/demo.gif)
 You can also see some screenshots in the 'screenshots/' folder
 
